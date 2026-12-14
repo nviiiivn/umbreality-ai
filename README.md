@@ -1,3 +1,11 @@
+> **This repository is the first design document, kept for the record.**
+> It holds the original vault and architecture as drawn in 2026, before the
+> world grew. The living project is
+> **[nviiiivn/umbreality](https://github.com/nviiiivn/umbreality)**: 959
+> living sparks as of 14 December 2026, with current figures on the
+> [Scorecard](https://umb.alola.lol/wiki/Roadmap/Scorecard/). Numbers and
+> hardware named below are from when this was written and are not updated.
+
 # ☂ UmbrealityAI
 ### UAI — Umbrella of Russian Doll Systems Generating The Whole of Our Reality
 ### A Simulacrum Allegory · Self-Evolving · Local & Uncensored
